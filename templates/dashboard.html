@@ -3,17 +3,28 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Dashboard · Sistema de Clínica</title>
+  <title>Centro Médico San Juan</title>
   <link rel="stylesheet" href="/static/estilos.css" />
 </head>
 <body class="pagina-dashboard">
   <header class="encabezado">
     <div>
-      <h1>Panel de Clínica</h1>
+      <h1>Registro Médico</h1>
       <p class="subtitulo">Sesión: {{ nombre_usuario }}</p>
     </div>
     <button id="boton-salir" class="boton-secundario">Cerrar sesión</button>
   </header>
+
+  <!-- MENÚ  -->
+  <nav class="menu-sencillo">
+    <ul>
+      <li><a href="#citas">Citas</a></li>
+      <li><a href="#consultas">Consultas</a></li>
+      <li><a href="#recetas">Recetas</a></li>
+      <li><a href="#pacientes-doctores">Pacientes / Doctores</a></li>
+      <li><a href="#medicamentos">Medicamentos</a></li>
+    </ul>
+  </nav>
 
   <section class="tarjetas-resumen" id="tarjetas-resumen">
     <article class="tarjeta">
@@ -37,7 +48,7 @@
   <main class="contenido-principal">
 
     <!-- ================= CITAS ================= -->
-    <section class="panel">
+    <section class="panel" id="citas">
       <h2>Agendar cita</h2>
       <form id="formulario-cita" class="formulario-en-linea">
         <select id="cita-paciente" required></select>
@@ -68,7 +79,7 @@
     </section>
 
     <!-- ================= CONSULTAS ================= -->
-    <section class="panel">
+    <section class="panel" id="consultas">
       <h2>Registrar consulta (atender una cita pendiente)</h2>
       <form id="formulario-consulta" class="formulario-vertical">
         <select id="consulta-cita" required></select>
@@ -96,7 +107,7 @@
     </section>
 
     <!-- ================= RECETAS ================= -->
-    <section class="panel">
+    <section class="panel" id="recetas">
       <h2>Recetar medicamento</h2>
       <form id="formulario-receta" class="formulario-en-linea">
         <select id="receta-consulta" required></select>
@@ -125,7 +136,7 @@
     </section>
 
     <!-- ================= PACIENTES Y DOCTORES ================= -->
-    <section class="panel panel-doble">
+    <section class="panel panel-doble" id="pacientes-doctores">
       <div>
         <h2>Registrar paciente</h2>
         <form id="formulario-paciente" class="formulario-vertical">
@@ -154,7 +165,7 @@
     </section>
 
     <!-- ================= MEDICAMENTOS ================= -->
-    <section class="panel">
+    <section class="panel" id="medicamentos">
       <h2>Registrar medicamento</h2>
       <form id="formulario-medicamento" class="formulario-en-linea">
         <input type="text" id="m-nombre" placeholder="Nombre" required />

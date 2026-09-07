@@ -1,12 +1,13 @@
 :root {
-  --azul: #2563eb;
+  --azul: #86acff;
   --azul-oscuro: #1e40af;
-  --gris-fondo: #f3f4f6;
+  --gris-fondo: #a0a5ae;
   --gris-borde: #d1d5db;
   --texto: #1f2937;
   --verde: #16a34a;
   --rojo: #dc2626;
   --amarillo: #d97706;
+  --celeste: #65ceff7b;
 }
 
 * {
@@ -30,7 +31,7 @@ body {
 }
 
 .tarjeta-login {
-  background: white;
+  background: rgb(152, 208, 231);
   padding: 2.5rem;
   border-radius: 12px;
   box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
@@ -45,7 +46,7 @@ body {
 }
 
 .subtitulo {
-  color: #6b7280;
+  color: #283248;
   margin-top: 0;
   margin-bottom: 1.5rem;
 }
@@ -87,7 +88,7 @@ button {
   font-size: 0.95rem;
   font-weight: 600;
   background: var(--azul);
-  color: white;
+  color: rgb(255, 255, 255);
   margin-top: 0.75rem;
 }
 
@@ -96,7 +97,7 @@ button:hover {
 }
 
 .boton-secundario {
-  background: transparent;
+  background: rgb(255, 168, 61);
   color: var(--texto);
   border: 1px solid var(--gris-borde);
   margin-top: 0;
@@ -132,7 +133,7 @@ button:hover {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  background: white;
+  background: rgb(150, 255, 250);
   padding: 1rem 2rem;
   border-bottom: 1px solid var(--gris-borde);
 }
@@ -177,7 +178,7 @@ button:hover {
 }
 
 .panel {
-  background: white;
+  background: rgb(232, 244, 255);
   border-radius: 10px;
   padding: 1.5rem;
   box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
@@ -248,3 +249,96 @@ button:hover {
     grid-template-columns: 1fr;
   }
 }
+
+
+
+
+
+
+/* ============================================
+   ESTILOS PARA EL MENÚ - estilos.css
+   ============================================ */
+
+/* Contenedor principal del menú */
+.menu-sencillo {
+  background: linear-gradient(135deg, #345cfc, #2d4373);
+  padding: 0;
+  margin: 0 0 20px 0;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+  border-bottom: 3px solid #4a90d9;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+/* Lista del menú */
+.menu-sencillo ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Elementos de la lista */
+.menu-sencillo li {
+  margin: 0;
+  padding: 0;
+  position: relative;
+}
+
+/* Enlaces del menú */
+.menu-sencillo a {
+  display: block;
+  color: #ffffff;
+  text-decoration: none;
+  padding: 14px 28px;
+  font-size: 15px;
+  font-weight: 600;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  transition: all 0.3s ease;
+  border-right: 1px solid rgba(255, 255, 255, 0.1);
+  position: relative;
+}
+
+/* Eliminar borde derecho del último elemento */
+.menu-sencillo li:last-child a {
+  border-right: none;
+}
+
+/* Efecto hover */
+.menu-sencillo a:hover {
+  background-color: rgba(255, 255, 255, 0.15);
+  color: #ffd700;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+/* Efecto active (cuando se hace clic) */
+.menu-sencillo a:active {
+  transform: translateY(0);
+  background-color: rgba(255, 255, 255, 0.25);
+}
+
+/* Línea decorativa inferior en hover */
+.menu-sencillo a::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  width: 0;
+  height: 3px;
+  background: #ffd700;
+  transition: all 0.3s ease;
+  transform: translateX(-50%);
+}
+
+.menu-sencillo a:hover::after {
+  width: 70%;
+}
+
